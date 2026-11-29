@@ -2,7 +2,7 @@
 title: Deputy Project Manager
 employer: DMart Foundation (Avenue Supermarts Ltd)
 employer_short: DMart Foundation
-industry: Non-profit, education
+industry: CSR arm of a top Indian retail chain
 location: Mumbai, India
 start: 2022-05
 end: 2024-07

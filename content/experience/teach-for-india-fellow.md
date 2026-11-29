@@ -2,7 +2,7 @@
 title: Community Development Fellow
 employer: Teach For India
 employer_short: Teach For India
-industry: Non-profit, education
+industry: Non-profit working to end educational inequity (Great Place to Work-Certified)
 location: Mumbai, India
 start: 2020-07
 end: 2022-04

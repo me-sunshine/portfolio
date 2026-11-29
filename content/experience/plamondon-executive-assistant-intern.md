@@ -2,7 +2,7 @@
 title: Executive Assistant Intern
 employer: Plamondon Chartered Professional Accountant Corporation
 employer_short: Plamondon CPA
-industry: Professional services
+industry: Cross-border financial and advisory firm (Canada, UAE)
 location: Canada (remote)
 start: 2024-08
 end: 2025-01

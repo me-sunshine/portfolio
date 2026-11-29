@@ -170,7 +170,7 @@ content:
       - { name: title, label: Job title, type: string, required: true }
       - { name: employer, label: Employer (full name), type: string, required: true }
       - { name: employer_short, label: Employer (short name), type: string }
-      - { name: industry, label: Industry, type: string }
+      - { name: industry, label: One-liner about the organisation, type: string, description: "Shown under the job title, e.g. E-commerce resale and AI-driven operations" }
       - { name: location, label: Location, type: string }
       - { name: start, label: Start (YYYY-MM), type: string, required: true, pattern: { regex: "^\\d{4}-\\d{2}$", message: "Use YYYY-MM, e.g. 2024-08" } }
       - { name: end, label: End (YYYY-MM), type: string, description: Leave empty for a current role., pattern: { regex: "^(\\d{4}-\\d{2})?$", message: "Use YYYY-MM, or leave empty" } }

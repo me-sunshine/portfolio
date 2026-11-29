@@ -16,4 +16,4 @@ achievements:
 skills: [Operations improvement, Resale partnerships, Product assessment, Logistics coordination, AI-assisted workflows]
 published: true
 ---
-A Berlin company working in e-commerce resale with AI-driven operations. Four-month internship, November 2026 to February 2027.
+A Berlin company working in e-commerce resale with AI-driven operations. Internship, November 2026 to February 2027.

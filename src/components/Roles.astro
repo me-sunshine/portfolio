@@ -9,10 +9,11 @@ const rendered = await Promise.all(roles.map(async (r: any) => ({ r, Content: (a
     <summary>
       <b>{r.data.title}, {r.data.employer_short || r.data.employer}</b>
       <time>{period(r.data.start, r.data.end)}</time>
+      {r.data.industry && <span class="org">{r.data.industry}</span>}
       {r.data.summary && <span>{r.data.summary}</span>}
     </summary>
     <div class="body">
-      <p class="small">{[r.data.employer, r.data.industry, r.data.location].filter(Boolean).join(' · ')}</p>
+      <p class="small">{[r.data.employer, r.data.location].filter(Boolean).join(' · ')}</p>
       <Content />
       {r.data.achievements.length > 0 && <ul>{r.data.achievements.map((a: string) => <li>{a}</li>)}</ul>}
       {r.data.skills.length > 0 && <ul class="tags" aria-label="Skills demonstrated">{r.data.skills.map((s: string) => <li>{s}</li>)}</ul>}
